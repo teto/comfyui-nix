@@ -61,10 +61,13 @@ let
       versions
       ;
   };
+  # owner/repo can be overridden in versions.nix to build from a fork
+  comfyuiOwner = versions.comfyui.owner or "Comfy-Org";
+  comfyuiRepo = versions.comfyui.repo or "ComfyUI";
   comfyuiSrc = pkgs.applyPatches {
     src = pkgs.fetchFromGitHub {
-      owner = "Comfy-Org";
-      repo = "ComfyUI";
+      owner = comfyuiOwner;
+      repo = comfyuiRepo;
       inherit (versions.comfyui) rev hash;
     };
     patches = [ ../nix/patches/comfyui-cpu-fallback.patch ];
@@ -457,7 +460,7 @@ let
     };
     meta = {
       description = "ComfyUI - A powerful and modular diffusion model GUI";
-      homepage = "https://github.com/Comfy-Org/ComfyUI";
+      homepage = "https://github.com/${comfyuiOwner}/${comfyuiRepo}";
       license = with lib.licenses; [
         gpl3
         agpl3Only

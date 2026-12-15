@@ -28,10 +28,14 @@ let
 in
 {
   comfyui = {
-    version = "0.49.0";
-    releaseDate = "2026-12-15T01:20:26Z";
-    rev = "81ede5430d11d1b4020e8bf0d84fbf990896696e";
-    hash = "sha256-8ew1wqgDIgqUXKUAXRQ5+FZHdwvknhh82QBsMzGhPOM=";
+    # Point owner/repo at a fork to build ComfyUI from it (rev/hash must match the fork).
+    owner = "Comfy-Org";
+    repo = "ComfyUI";
+    version = "0.48.0";
+    releaseDate = "2026-12-09T20:37:32Z";
+    # PR #17199 head (refs/pull/17199/head)
+    rev = "7a9863a08eb262cf4a4889f242b70bedb2f61030";
+    hash = "sha256-FQtwpKQo4rJnGVQ715eyyqGQLgE05ibMR6e2oxGqqhk=";
   };
 
   vendored = {
