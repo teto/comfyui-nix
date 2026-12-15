@@ -30,8 +30,9 @@ in
   comfyui = {
     version = "0.48.0";
     releaseDate = "2026-12-09T20:37:32Z";
-    rev = "96489a738aa2b10cf8505d63348543d5d9e0595a";
-    hash = "sha256-MnUjERfIQSEc5zlU0gfiogSoAHT+uWXUeZuRNk+y4GU=";
+    # PR #17199 head (refs/pull/17199/head)
+    rev = "7a9863a08eb262cf4a4889f242b70bedb2f61030";
+    hash = "sha256-FQtwpKQo4rJnGVQ715eyyqGQLgE05ibMR6e2oxGqqhk=";
   };
 
   vendored = {
